@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="br-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="addEndereco.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header class="header">
+        <!--Logo-->
+        <a href="#" class="logo">
+            <img src="../../main/resources/static/images/7.png" alt="">
+        </a>
+
+        <!--Iniciando os icones na tela-->
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <!-- <a href="#product" target="_self">Loja</a> -->
+
+        </nav>
+        <div class="icons">
+ 
+            <a href="#" target="_parent">
+                <div class="fas fa-user" id="user-btn">
+                    <div class="fas fa-angle-down" id="arrowdown-btn"></div>
+                </div>
+            </a>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+        </div>
+        <!--Fim dos icones na tela-->
+
+
+        <div class="dropmenu-side">
+            <a href="../AddUser/AddUser.html">Regisrar</a>
+            <a href="../Login/login.html">Entrar</a>
+        </div>
+
+
+        <div class="cart-items-container">
+        </div>
+        <!--Fim dos items no carrinho -->
+
+    </header>
+    <!--Fim do topo header-->
+
+
+    <div class="Form">
+
+        <h1>Endereço</h1>
+        <form id="userForm">
+            <div class="tes1">
+                <label>
+                    <h3>CEP</h3>
+                    <input type="cep" id="cepFat" name="cep" class="input-cep" maxlength="9"
+                        onblur="loadCEP(this.value,'endereco1')">
+                </label>
+                <label>
+                    <h3>Logradouro</h3>
+                    <input type="text" id="endereco1-logradouro" class="input-logradouro" required>
+                </label>
+
+
+                <label>
+                    <h3>Número</h3>
+                    <input type="text" id="endereco1-numero" required>
+                </label>
+            </div>
+
+            <div class="tes2">
+                <!-- <label>
+                    <h3>Complemento</h3>
+                    <input type="text" id="complemento">
+                </label> -->
+
+                <label>
+                    <h3>Bairro</h3>
+                    <input type="text" id="endereco1-bairro" required>
+                </label>
+                <label>
+                    <h3>Cidade</h3>
+                    <input type="text" id="endereco1-cidade" required>
+                </label>
+
+                <label>
+                    <h3>UF</h3>
+                    <input type="text" id="endereco1-uf" required>
+                </label>
+            </div>
+            <div class="buttonAdicionar">
+                
+                <a href="../Home/index.html"><button type="button" id="btn-finalizar">Finalizar</button>
+                </a>
+            </div>
+        </form>
+
+    </div>
+
+</body>
+
+</html>

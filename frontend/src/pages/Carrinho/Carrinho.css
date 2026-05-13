@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #a61212;
+    color: #fff;
+    font-family: sans-serif;
+    font-weight: bold;
+    }
+
+    main {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-top: 100px;
+    }
+     
+    .product {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    }
+    
+    .cart {
+    margin-top: 30px;
+    }
+    
+    .frete-options {
+    margin: 10px 0;
+    }
+
+    .frete-options select {
+        width: 15%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+    
+    .total {
+    font-weight: bold;
+    }
+    
+    button {
+    padding: 5px 10px;
+    cursor: pointer;
+    }
+
+    .botaoComprar {
+        padding: 15px 30px;
+        font-size: 18px;
+        border-radius: 8px;
+        background-color: #0e1351;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn-remover {
+        padding: 15px 30px;
+        font-size: 18px;
+        border-radius: 8px;
+        background-color: #0e1351;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    .frete-options label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: bold;
+    }
+    
+    .frete-options input[type="text"] {
+        width: 15%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }

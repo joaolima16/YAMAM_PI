@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="telaPrincipal.css">
+    <link rel="stylesheet" href="../public/Globalcss/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Tela Principal</title>
+</head>
+
+<body onload="verifyPermissons()">
+    
+
+    <header class="header">
+        <a href="#" class="logo">
+            <img src="../../main/resources/static/images/7.png" alt="">
+        </a>
+
+        <nav class="navbar">
+
+        </nav>
+        
+        <div class="icons">
+         
+            <div class="fa-solid fa-right-from-bracket" onclick="logoutUser()"></div>
+            <div class="fas fa-user" id="user-btn" onclick="redirectToRegister()">
+        </div>
+
+    </header>
+
+
+    <script src="script.js"></script>
+    <div class="container">
+ 
+        <h1>Bem-vindo!</h1>
+        <div class="options">
+            <!-- Para Administrador -->
+            <!-- Só mostrar se o usuário for Administrador -->
+            <a href="../ListaProdutos/listaProdutos.html" id="link_products">Listar Produtos</a>
+            <a href="../ListUsers/listaUsuarios.html">Listar Usuários</a>
+            <a href="../ListaPedidos/listaPedidos.html" id="link_pedidos">Lista de pedidos</a>
+
+            <!-- Para Estoquista -->
+            <!-- Só mostrar se o usuário for Estoquista -->
+            <!-- <a href="listar_produtos.html">Listar Produtos</a>
+            <a href="listar_pedidos.html">Listar Pedidos</a> -->
+        </div>
+    </div>
+</body>
+
+</html>
